@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
-<meta name="app-version" content="1.5.0">
+<meta name="app-version" content="1.6.0">
 <title>GRUPOSECTRA</title>
 <meta name="description" content="Grupo Sectra - Sectra Security - Sectra Seguridad. Su seguridad, nuestro compromiso.">
 <meta name="keywords" content="Seguridad, Sectra, Sectra Security, Sectra Seguridad, Portonazos, Escolta, Policia, Claudio Dumenes, Carabineros de Chile">
@@ -71,17 +71,17 @@ footer .brand-logo{height:44px}
    linear-gradient(160deg,var(--navy-950),var(--navy-800));
   padding-top:110px;padding-bottom:70px}
 .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%)}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center}
+.hero-grid{position:relative;display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(30px,5vw,70px);align-items:center}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
 .eyebrow::before{content:"";width:34px;height:2px;background:var(--amber)}
-.hero h1{font-family:var(--display);font-size:clamp(40px,6.4vw,76px);line-height:1.05;margin:18px 0 26px;font-weight:800;letter-spacing:-.02em}
+.hero h1{font-family:var(--display);font-size:clamp(38px,5.2vw,68px);line-height:1.05;margin:18px 0 26px;font-weight:800;letter-spacing:-.02em}
 .hero h1 span{background:linear-gradient(90deg,var(--amber),#ff9a4d);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
 .tag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#dbe6f8}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-.video{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -30px #000,0 0 0 1px rgba(255,255,255,.14),0 0 70px -15px rgba(245,179,36,.35);background:#000;isolation:isolate}
+.video{position:relative;aspect-ratio:1920/804;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -30px #000,0 0 0 1px rgba(255,255,255,.14),0 0 70px -15px rgba(245,179,36,.35);background:#000;isolation:isolate}
 .video::after{content:"";position:absolute;inset:-1px;border-radius:24px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);pointer-events:none}
-.video iframe{width:100%;height:100%;border:0}
+.video video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
 .scroll-hint{position:absolute;bottom:22px;left:50%;translate:-50% 0;color:#9fb2d1;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
 
 /* Section heads */
@@ -205,7 +205,7 @@ footer{background:var(--navy-950);color:#a9b8d1;padding:44px 0 36px;font-size:15
 
 <header id="top">
   <div class="container nav">
-    <a href="#inicio" class="brand" aria-label="Sectra Seguridad - Grupo Sectra"><img class="brand-logo" src="images/sectra-seguridad-logo.png?v=1.5.0" alt="Sectra Seguridad"></a>
+    <a href="#inicio" class="brand" aria-label="Sectra Seguridad - Grupo Sectra"><img class="brand-logo" src="images/sectra-seguridad-logo.png?v=1.6.0" alt="Sectra Seguridad"></a>
     <nav class="menu" id="menu" aria-label="Principal">
       <a href="#about">NOSOTROS</a>
       <a href="#gallery">SERVICIOS</a>
@@ -238,7 +238,10 @@ footer{background:var(--navy-950);color:#a9b8d1;padding:44px 0 36px;font-size:15
       </div>
     </div>
     <div class="video reveal">
-      <iframe src="https://player.vimeo.com/video/275116748?title=0&byline=0&portrait=0&dnt=1&playsinline=1&color=f5b324" title="SPOT SECTRA SEGURIDAD" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <video id="spot" controls playsinline preload="none" poster="images/spot-poster.jpg?v=1.6.0" aria-label="SPOT SECTRA SEGURIDAD">
+        <source data-hd="video/spot-sectra-1080.mp4?v=1.6.0" data-sd="video/spot-sectra-720.mp4?v=1.6.0" src="video/spot-sectra-720.mp4?v=1.6.0" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+      </video>
     </div>
   </div>
   <div class="scroll-hint">Desliza</div>
@@ -308,7 +311,7 @@ footer{background:var(--navy-950);color:#a9b8d1;padding:44px 0 36px;font-size:15
 <section class="brochure" id="brochure">
   <div class="container brochure-grid">
     <a class="brochure-cover reveal" href="brochure.html" aria-label="Ver brochure">
-      <img src="images/brochure-portada.jpg?v=1.5.0" alt="Portada del brochure Grupo Sectra" loading="lazy">
+      <img src="images/brochure-portada.jpg?v=1.6.0" alt="Portada del brochure Grupo Sectra" loading="lazy">
     </a>
     <div class="reveal">
       <span class="kicker">BROCHURE</span>
@@ -318,7 +321,7 @@ footer{background:var(--navy-950);color:#a9b8d1;padding:44px 0 36px;font-size:15
         <a class="btn btn-primary" href="brochure.html">Ver brochure
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14L21 3M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg>
         </a>
-        <a class="btn btn-ghost" href="assets/brochure-sectra.pdf?v=1.5.0" download="Brochure-Grupo-Sectra.pdf">Descargar PDF</a>
+        <a class="btn btn-ghost" href="assets/brochure-sectra.pdf?v=1.6.0" download="Brochure-Grupo-Sectra.pdf">Descargar PDF</a>
       </div>
     </div>
   </div>
@@ -330,16 +333,16 @@ footer{background:var(--navy-950);color:#a9b8d1;padding:44px 0 36px;font-size:15
     <span class="kicker">CLIENTES</span>
     <h2 class="h2">NUESTROS CLIENTES</h2>
     <div class="logos">
-      <div class="logo-card"><img src="images/clientes/apl.png?v=1.5.0" alt="APL Logistics" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/blue-express.png?v=1.5.0" alt="Blue Express" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/doite.png?v=1.5.0" alt="Doite Outdoor" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/tnt-litcargo.png?v=1.5.0" alt="TNT y LitCargo" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/ecolab.png?v=1.5.0" alt="Ecolab" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/sade.png?v=1.5.0" alt="SADE" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/cgestiona.png?v=1.5.0" alt="CGestiona Condominios" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/first.png?v=1.5.0" alt="First Rent a Car" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/penrose.png?v=1.5.0" alt="Penrose Administración de Condominios" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/rally-mobil.png?v=1.5.0" alt="Rally Mobil" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/apl.png?v=1.6.0" alt="APL Logistics" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/blue-express.png?v=1.6.0" alt="Blue Express" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/doite.png?v=1.6.0" alt="Doite Outdoor" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/tnt-litcargo.png?v=1.6.0" alt="TNT y LitCargo" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/ecolab.png?v=1.6.0" alt="Ecolab" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/sade.png?v=1.6.0" alt="SADE" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/cgestiona.png?v=1.6.0" alt="CGestiona Condominios" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/first.png?v=1.6.0" alt="First Rent a Car" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/penrose.png?v=1.6.0" alt="Penrose Administración de Condominios" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/rally-mobil.png?v=1.6.0" alt="Rally Mobil" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -390,7 +393,7 @@ footer{background:var(--navy-950);color:#a9b8d1;padding:44px 0 36px;font-size:15
 
 <footer>
   <div class="container foot">
-    <a href="#inicio" class="brand" aria-label="Sectra Seguridad - Grupo Sectra"><img class="brand-logo" src="images/sectra-seguridad-logo.png?v=1.5.0" alt="Sectra Seguridad"></a>
+    <a href="#inicio" class="brand" aria-label="Sectra Seguridad - Grupo Sectra"><img class="brand-logo" src="images/sectra-seguridad-logo.png?v=1.6.0" alt="Sectra Seguridad"></a>
     <div class="foot-links">
       <a href="https://asetran.cl/gruposectra/sectrasecurity.html">Sectra Security</a>
       <a href="https://asetran.cl/gruposectra/sectraseguridad.html">Sectra Seguridad</a>
@@ -423,9 +426,19 @@ footer{background:var(--navy-950);color:#a9b8d1;padding:44px 0 36px;font-size:15
   });
   msg.style.display='none';
 
+
+  // Video: usa 1080p en pantallas grandes con buena conexion, 720p en el resto
+  (function(){
+    const v=document.getElementById('spot'); if(!v) return;
+    const src=v.querySelector('source');
+    const c=navigator.connection||{};
+    const slow=c.saveData||/(^|-)(slow-2g|2g|3g)$/.test(c.effectiveType||'');
+    if(innerWidth>=900 && !slow){src.src=src.dataset.hd; v.load();}
+  })();
+
   // Control de versiones: si hay una version nueva publicada, recarga sin usar la cache
   (function(){
-    const APP_VERSION='1.5.0';
+    const APP_VERSION='1.6.0';
     fetch('version.json?t='+Date.now(),{cache:'no-store'})
       .then(r=>r.ok?r.json():null)
       .then(d=>{
