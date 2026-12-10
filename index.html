@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
-<meta name="app-version" content="1.2.1">
+<meta name="app-version" content="1.3.0">
 <title>GRUPOSECTRA</title>
 <meta name="description" content="Grupo Sectra - Sectra Security - Sectra Seguridad. Su seguridad, nuestro compromiso.">
 <meta name="keywords" content="Seguridad, Sectra, Sectra Security, Sectra Seguridad, Portonazos, Escolta, Policia, Claudio Dumenes, Carabineros de Chile">
@@ -118,6 +118,20 @@ footer .brand-logo{height:44px}
 .card h3{font-family:var(--display);font-size:20px;line-height:1.3;margin-bottom:12px;color:var(--navy-900)}
 .card p{color:var(--muted);font-size:16px}
 
+
+/* Brochure */
+.brochure{background:linear-gradient(160deg,var(--navy-900),var(--navy-700));color:#fff;position:relative;overflow:hidden}
+.brochure .kicker{color:var(--amber)}
+.brochure .h2{color:#fff}
+.brochure-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,80px);align-items:center}
+.brochure-cover{display:block;max-width:340px;margin-inline:auto;border-radius:14px;overflow:hidden;box-shadow:0 40px 70px -30px #000,0 0 0 1px rgba(255,255,255,.14);transition:.35s;transform:rotate(-2deg)}
+.brochure-cover:hover{transform:rotate(0) translateY(-6px)}
+.brochure-cover img{width:100%;height:auto}
+.brochure p.sub{margin:18px 0 28px;color:#d6e1f3;font-size:clamp(17px,2vw,20px)}
+.brochure-actions{display:flex;gap:14px;flex-wrap:wrap}
+@media (max-width:960px){.brochure-grid{grid-template-columns:1fr;text-align:center}.brochure-actions{justify-content:center}}
+@media (max-width:520px){.brochure-actions .btn{width:100%;justify-content:center}}
+
 /* Clients */
 .clients{background:#fff;text-align:center}
 .logos{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:40px}
@@ -191,10 +205,11 @@ footer{background:var(--navy-950);color:#a9b8d1;padding:44px 0 36px;font-size:15
 
 <header id="top">
   <div class="container nav">
-    <a href="#inicio" class="brand" aria-label="Sectra Seguridad - Grupo Sectra"><img class="brand-logo" src="images/sectra-seguridad-logo.png?v=1.2.1" alt="Sectra Seguridad"></a>
+    <a href="#inicio" class="brand" aria-label="Sectra Seguridad - Grupo Sectra"><img class="brand-logo" src="images/sectra-seguridad-logo.png?v=1.3.0" alt="Sectra Seguridad"></a>
     <nav class="menu" id="menu" aria-label="Principal">
       <a href="#about">NOSOTROS</a>
       <a href="#gallery">SERVICIOS</a>
+      <a href="#brochure">BROCHURE</a>
       <a href="#contact" class="cta">CONTACTO</a>
     </nav>
     <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
@@ -289,22 +304,42 @@ footer{background:var(--navy-950);color:#a9b8d1;padding:44px 0 36px;font-size:15
   </div>
 </section>
 
+<!-- BROCHURE -->
+<section class="brochure" id="brochure">
+  <div class="container brochure-grid">
+    <a class="brochure-cover reveal" href="assets/brochure-sectra.pdf?v=1.3.0" target="_blank" rel="noopener" aria-label="Ver brochure en PDF">
+      <img src="images/brochure-portada.jpg?v=1.3.0" alt="Portada del brochure Grupo Sectra" loading="lazy">
+    </a>
+    <div class="reveal">
+      <span class="kicker">BROCHURE</span>
+      <h2 class="h2">Gerenciamiento de Riesgo, Seguridad domiciliaria e industrial, Seguridad tecnológica de instalaciones</h2>
+      <p class="sub">GRUPO SECTRA - SECTRA SECURITY - SECTRA SEGURIDAD</p>
+      <div class="brochure-actions">
+        <a class="btn btn-primary" href="assets/brochure-sectra.pdf?v=1.3.0" target="_blank" rel="noopener">Ver brochure
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14L21 3M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="assets/brochure-sectra.pdf?v=1.3.0" download="Brochure-Grupo-Sectra.pdf">Descargar PDF</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- CLIENTES -->
 <section class="clients" id="clients">
   <div class="container reveal">
     <span class="kicker">CLIENTES</span>
     <h2 class="h2">NUESTROS CLIENTES</h2>
     <div class="logos">
-      <div class="logo-card"><img src="images/clientes/apl.png?v=1.2.1" alt="APL Logistics" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/blue-express.png?v=1.2.1" alt="Blue Express" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/doite.png?v=1.2.1" alt="Doite Outdoor" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/tnt-litcargo.png?v=1.2.1" alt="TNT y LitCargo" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/ecolab.png?v=1.2.1" alt="Ecolab" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/sade.png?v=1.2.1" alt="SADE" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/cgestiona.png?v=1.2.1" alt="CGestiona Condominios" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/first.png?v=1.2.1" alt="First Rent a Car" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/penrose.png?v=1.2.1" alt="Penrose Administración de Condominios" loading="lazy"></div>
-      <div class="logo-card"><img src="images/clientes/rally-mobil.png?v=1.2.1" alt="Rally Mobil" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/apl.png?v=1.3.0" alt="APL Logistics" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/blue-express.png?v=1.3.0" alt="Blue Express" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/doite.png?v=1.3.0" alt="Doite Outdoor" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/tnt-litcargo.png?v=1.3.0" alt="TNT y LitCargo" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/ecolab.png?v=1.3.0" alt="Ecolab" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/sade.png?v=1.3.0" alt="SADE" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/cgestiona.png?v=1.3.0" alt="CGestiona Condominios" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/first.png?v=1.3.0" alt="First Rent a Car" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/penrose.png?v=1.3.0" alt="Penrose Administración de Condominios" loading="lazy"></div>
+      <div class="logo-card"><img src="images/clientes/rally-mobil.png?v=1.3.0" alt="Rally Mobil" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -355,11 +390,11 @@ footer{background:var(--navy-950);color:#a9b8d1;padding:44px 0 36px;font-size:15
 
 <footer>
   <div class="container foot">
-    <a href="#inicio" class="brand" aria-label="Sectra Seguridad - Grupo Sectra"><img class="brand-logo" src="images/sectra-seguridad-logo.png?v=1.2.1" alt="Sectra Seguridad"></a>
+    <a href="#inicio" class="brand" aria-label="Sectra Seguridad - Grupo Sectra"><img class="brand-logo" src="images/sectra-seguridad-logo.png?v=1.3.0" alt="Sectra Seguridad"></a>
     <div class="foot-links">
       <a href="https://asetran.cl/gruposectra/sectrasecurity.html">Sectra Security</a>
       <a href="https://asetran.cl/gruposectra/sectraseguridad.html">Sectra Seguridad</a>
-      <a href="https://asetran.cl/gruposectra/assets/brochure-ssecurity-2.pdf">Brochure</a>
+      <a href="assets/brochure-sectra.pdf?v=1.3.0">Brochure</a>
       <a href="https://www.facebook.com/Sectra-Seguridad-723065481183003/">Facebook</a>
     </div>
   </div>
@@ -390,7 +425,7 @@ footer{background:var(--navy-950);color:#a9b8d1;padding:44px 0 36px;font-size:15
 
   // Control de versiones: si hay una version nueva publicada, recarga sin usar la cache
   (function(){
-    const APP_VERSION='1.2.1';
+    const APP_VERSION='1.3.0';
     fetch('version.json?t='+Date.now(),{cache:'no-store'})
       .then(r=>r.ok?r.json():null)
       .then(d=>{
